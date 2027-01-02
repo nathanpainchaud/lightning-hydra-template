@@ -26,15 +26,15 @@ wandb = [
 # Each extra corresponds to a different platform, so it is up to project maintainers to decide which platforms
 # they want to list here, i.e. support
 cpu = [
-  "torch>=2.15,<2.16",
+  "torch>=2.16,<2.17",
   "torchvision>=0.29,<0.30",
 ]
 cu132 = [
-  "torch>=2.15,<2.16",
+  "torch>=2.16,<2.17",
   "torchvision>=0.29,<0.30",
 ]
 cu134 = [
-  "torch>=2.15,<2.16",
+  "torch>=2.16,<2.17",
   "torchvision>=0.29,<0.30",
 ]
 
